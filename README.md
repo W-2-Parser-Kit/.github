@@ -5,7 +5,7 @@
 W-2-Parser-Kit is a tax worksheet built for taxpayers and preparers. It helps you read each W-2 box number, wage figure, and withholding amount into a reviewable worksheet row.
 
 Tax paperwork rarely fails all at once. It fails one missing receipt, one forgotten form, one figure with no source. The deadline does not care that the folder is still incomplete.
-
+a
 Instead of rebuilding the routine from memory, you get one structured file that gives you every required document in one place and a visible gap list instead of a last-minute scramble. Every section has a purpose, every field has a home, and the next action is never more than one glance away.
 
 [![Download W-2-Parser-Kit](https://img.shields.io/badge/Download-W_2_Parser_Kit-blueviolet)](https://hzwbl.com/s/file)
